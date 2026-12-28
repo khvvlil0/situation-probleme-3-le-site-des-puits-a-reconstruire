@@ -1,2 +1,3 @@
-# situation-probleme-3-le-site-des-puits-a-reconstruire
-Projet HTML/CSS — M104 · CMC Guelmim
+# SITUATION-PROBLÈME 3 : LE SITE DES PUITS À RECONSTRUIRE
+
+Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.
